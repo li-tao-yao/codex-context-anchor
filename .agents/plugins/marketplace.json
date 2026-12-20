@@ -1,0 +1,20 @@
+{
+  "name": "codex-context-anchor",
+  "interface": {
+    "displayName": "Codex Context Anchor"
+  },
+  "plugins": [
+    {
+      "name": "context-anchor-lite",
+      "source": {
+        "source": "local",
+        "path": "./plugins/context-anchor-lite"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

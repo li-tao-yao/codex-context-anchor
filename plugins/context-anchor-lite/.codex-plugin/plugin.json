@@ -1,0 +1,27 @@
+{
+  "name": "context-anchor-lite",
+  "version": "1.0.2",
+  "description": "Local, workspace-scoped project decisions and selective recall after compaction for Codex.",
+  "author": {
+    "name": "li-tao-yao",
+    "url": "https://github.com/li-tao-yao"
+  },
+  "homepage": "https://github.com/li-tao-yao/codex-context-anchor",
+  "repository": "https://github.com/li-tao-yao/codex-context-anchor",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "memory",
+    "context",
+    "continuity"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Context Anchor Lite",
+    "shortDescription": "按项目保存明确决定，在续接和压缩后按需恢复。",
+    "longDescription": "本地存储项目决定、底稿和下一步。支持普通中文和英文，按工作目录隔离。无需额外的模型调用。",
+    "developerName": "li-tao-yao",
+    "category": "Productivity",
+    "brandColor": "#0F766E"
+  }
+}
